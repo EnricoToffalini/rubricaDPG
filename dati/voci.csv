@@ -14,17 +14,31 @@ posti-tesi,Posti tesi ancora disponibili,Tesi e didattica,disponibil*; capienza;
 https://psicologia.unipd.it/studenti-iscritti/didattica-offerta-formativa/prove-finali",2026-11-25
 registro-lezioni,Registro delle lezioni,Tesi e didattica,registro; registro didattico; registro lezioni; ore; lezioni; attività didattica; InTime; U-Web; compil*; chiud*; firm*,Registro InTime · SSO,https://unipd.u-web.cineca.it/appts/registro/,,,didattica.dpg@unipd.it,,,,,,,,,,,,,,"In U-Web InTime, «I miei impegni» elenca i registri dell’anno con le ore svolte per ciascun insegnamento. Per problemi sul registro scrivi alla segreteria didattica.","Indicazione di Enrico, 2026-11-25
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=8",2026-11-25
-segreteria-didattica,Segreteria didattica DPG,Tesi e didattica,Syllabus; commissioni esame; Esse3; consiglio di corso di studio; CdS; incarichi di insegnamento; bando docenza; contratto di insegnamento; didattica integrativa; copertura insegnamenti; offerta formativa; riesame,,didattica.dpg@unipd.it,,Didattica DPG,https://www.dpg.unipd.it/corsi,istruzioni,,,,,,,,,,,,,"Syllabus, commissioni d’esame in Esse3, incarichi e contratti di insegnamento.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=8
+segreteria-didattica,Segreteria didattica DPG,Tesi e didattica,Syllabus; commissioni esame; Esse3; consiglio di corso di studio; CdS; incarichi di insegnamento; bando docenza; contratto di insegnamento; didattica integrativa; copertura insegnamenti; offerta formativa; riesame,,didattica.dpg@unipd.it,,Didattica DPG,https://www.dpg.unipd.it/corsi,istruzioni,,,,,,,,,,,,,"**Per Syllabus e registri:** indicazioni sulla compilazione, approvazione e problemi.
+
+**Per le commissioni d’esame:** definizione e inserimento in Esse3.
+
+**Per incarichi e contratti di insegnamento:** coperture, bandi e didattica integrativa.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=8
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=10
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=11",2026-11-25
-comitato-etico,Parere del Comitato etico,Ricerca,comitato etico area 17; etica; ethos; ethics; IRB; protocollo; parere; approv*; richie*; domanda; modulo; sottomission*; present*; invi*,Portale richieste,https://comitati-etici-unipd.scientificnetwork.org/,,,comitato.etico.area17@unipd.it,,Istruzioni,https://ethos.psy.unipd.it/it/richiesta-di-parere/,istruzioni,,,,,,,,,,,"https://ethos.psy.unipd.it/it/richiesta-di-parere/
-https://ethos.psy.unipd.it/it/composizione/",2026-11-25
-progetti-ricerca,Progetti e finanziamenti di ricerca,Ricerca,PRIN; PNRR; BIRD; STARS; FIRB; ERC; Marie Curie; MSCA; Horizon; COST; bando; finanziament*; grant; progett*; rendicont*; audit; Talent; Seal of Excellence,,ricerca.dpg@unipd.it,,Ricerca DPG,https://www.dpg.unipd.it/ricerca,istruzioni,,,,,,,,,,,,,"Supporto dalla stesura alla rendicontazione, per bandi nazionali, europei e di Ateneo.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=16
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=18",2026-11-25
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=11",2026-12-02
+comitato-etico,Parere del Comitato etico,Ricerca,comitato etico area 17; etica; ethos; ethics; IRB; protocollo; parere; approv*; richie*; domanda; modulo; sottomission*; present*; invi*,Portale richieste,https://comitati-etici-unipd.scientificnetwork.org/,,,comitato.etico.area17@unipd.it,,Istruzioni,https://ethos.psy.unipd.it/it/richiesta-di-parere/,istruzioni,,,,,,,,,,"**Per una nuova richiesta:** solo dal portale, per progetti di Area 17 di chi afferisce ai Dipartimenti psicologici. Per la tesi la domanda passa dal docente di riferimento.
+
+**Allegati da caricare sempre:** documento d’identità del proponente e consenso informato; anche l’informativa sui dati, se raccogli dati personali. I moduli generati dal portale vanno scaricati, riletti, corretti e ricaricati, anche se non li cambi: senza allegati il protocollo torna indietro.
+
+**Per una revisione:** rispondi punto per punto in `Note e commenti`, riportando ogni osservazione del Comitato. Se cambi il protocollo, controlla e se serve riallega i moduli.","https://ethos.psy.unipd.it/it/richiesta-di-parere/
+https://ethos.psy.unipd.it/it/composizione/",2026-12-02
+progetti-ricerca,Progetti e finanziamenti di ricerca,Ricerca,PRIN; PNRR; BIRD; STARS; FIRB; ERC; Marie Curie; MSCA; Horizon; COST; bando; finanziament*; grant; progett*; rendicont*; audit; Talent; Seal of Excellence,,ricerca.dpg@unipd.it,,Ricerca DPG,https://www.dpg.unipd.it/ricerca,istruzioni,,,,,,,,,,,,,"Supporto alla progettazione, alla presentazione e alla gestione fino a rendicontazione e audit.
+
+**Per i bandi nazionali:** per esempio PRIN e PNRR.
+
+**Per i bandi di Ateneo:** per esempio BIRD, STARS e Visiting Scientist.
+
+**Per i bandi europei e internazionali:** per esempio ERC, Marie Curie e COST, compresi gli accordi con i partner.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=16
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=18",2026-12-02
 timesheet,Timesheet dei progetti,Ricerca,timesheet; time sheet; ore; rendicont*; progett*; PNRR; PRIN; Horizon; InTime; U-Web; compil*,Timesheet InTime · SSO,https://unipd.u-web.cineca.it/appts/timesheet/,,,ricerca.dpg@unipd.it,,,,,,,,,,,,,,«Il mio timesheet» apre il mese corrente. Per dubbi sulla rendicontazione scrivi all’indirizzo indicato.,"Indicazione di Enrico, 2026-11-25
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=16",2026-11-25
 relazione-annuale-ricercatori,Relazione annuale ricercatori,Ricerca,relazione annuale; relazion*; attività di ricerca; RTD; ricercator*; rendiconto annuale,Relazione annuale · SSO,https://richieste.dpg.psy.unipd.it/relazione-annuale/insert,,,,,,,,,,,,,,,,,Modulo «Richiesta per Relazione Annuale – Ricercatori» del portale richieste DPG.,"Portale richieste DPG (accesso SSO), Ricerca › Relazioni annuali",2026-11-25
-assegni-borse,"Assegni, borse e collaboratori di ricerca",Ricerca,assegn*; borsa di ricerca; borsist*; contratto di ricerca; collaboratore; cococo; lavoro autonomo; procedura comparativa; bando; reclut*; commissione giudicatrice; compenso,Moduli richiesta bando · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:100:::NO:100:F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513",,,ricerca.dpg@unipd.it,,Bandi DPG,https://www.dpg.unipd.it/bandi-concorsi,istruzioni,,,,,,,,,,"I moduli sono nell’area riservata.
+assegni-borse,"Assegni, borse e collaboratori di ricerca",Ricerca,assegn*; borsa di ricerca; borsist*; contratto di ricerca; collaboratore; cococo; lavoro autonomo; procedura comparativa; bando; reclut*; commissione giudicatrice; compenso,Moduli richiesta bando · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:209,513,3324",,,ricerca.dpg@unipd.it,,Bandi DPG,https://www.dpg.unipd.it/bandi-concorsi,istruzioni,,,,,,,,,,"I moduli sono nell’area riservata.
 
 **Per le borse di ricerca:** `Documenti e richieste` > `Richiesta emanazione bando per borsa di ricerca`.
 
@@ -32,15 +46,24 @@ assegni-borse,"Assegni, borse e collaboratori di ricerca",Ricerca,assegn*; borsa
 https://www.dpg.unipd.it/bandi-concorsi
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=16
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=28",2026-11-25
-reclutamento-partecipanti,Reclutare e pagare partecipanti,Ricerca,Sona; Sona Systems; partecipant*; soggetti sperimentali; volontari; crediti; reclut*; pagare; pagamento; compenso; bonifico; esperimento,Sona Systems,https://unipd-psy.sona-systems.com/,,Moduli pagamento · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,3377",,Reclutamento partecipanti,https://www.dpg.unipd.it/ricerca/reclutamento-partecipanti,istruzioni,,ricerca.dpg@unipd.it,,,,,,,,"**Per compensi fino a 25,82 €:** modulo di pagamento Mod. A (bonifico o rimborso).
+reclutamento-partecipanti,Reclutare e pagare partecipanti,Ricerca,Sona; Sona Systems; partecipant*; soggetti sperimentali; volontari; crediti; reclut*; pagare; pagamento; compenso; bonifico; esperimento,Sona Systems,https://unipd-psy.sona-systems.com/,,Moduli pagamento · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,3377",,Reclutamento partecipanti,https://www.dpg.unipd.it/ricerca/reclutamento-partecipanti,istruzioni,Guida ricercatori,https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Sona_System_guida_aggiornata.pdf,istruzioni,Sona,sonasystem.psicologia@unipd.it,,DPG,ricerca.dpg@unipd.it,,"**Per reclutare con Sona:** la prima volta serve un account `Researcher` (passaggi sotto).
+
+**Per compensi fino a 25,82 €:** modulo di pagamento Mod. A (bonifico o rimborso).
 
 **Per compensi oltre 25,82 €:** modulo di pagamento Mod. B.
 
-Per la gestione amministrativa scrivi all’indirizzo indicato.","https://www.dpg.unipd.it/ricerca/reclutamento-partecipanti
+Per la gestione amministrativa dei compensi scrivi all’indirizzo DPG.
+
+### Passaggi in Sona
+
+- Accedi con SSO, iscriviti come partecipante e chiedi l’account `Researcher` per mail all’indirizzo Sona.
+- Crea lo studio con `Add New Study` e chiedi l’approvazione con `Send Request`.
+- Apri gli slot in `My Studies` > `Timeslots`.","https://www.dpg.unipd.it/ricerca/reclutamento-partecipanti
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Sona_System_guida_aggiornata.pdf
 Area riservata DPG (Intranet GeBeS), voce Pagamenti soggetti sperimentali
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=17",2026-11-26
-open-access-ford,Contributo Open Access (FORD),Ricerca,open access; OA; APC; article processing charge; FORD; contributo; pubblicazion*; rivista; costi di pubblicazione,Modulo · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:100:::NO:100:F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513",,,,,,,,,,,,,,,,,"Nell’area riservata, menu «Documenti e richieste» › «Richiesta contributo FORD per Open Access».","Area riservata DPG (Intranet GeBeS), voce Documenti e richieste",2026-11-25
-eventi-ospiti,"Convegni, seminari e ospiti",Ricerca,evento; convegno; workshop; seminario; conferenza; organizz*; ospite; visiting scientist; visiting; academic guest; lettera di invito; patrocinio; Commissione Scientifica,,ricerca.dpg@unipd.it,,Moduli · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:100:::NO:100:F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513",,Patrocinio · SSO,https://richieste.dpg.psy.unipd.it/patrocinio/insert,,,,,,,,,,,"**Per i seminari:** area riservata, `Documenti e richieste` > `Richiesta autorizzazione per seminari`.
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=17",2026-12-02
+open-access-ford,Contributo Open Access (FORD),Ricerca,open access; OA; APC; article processing charge; FORD; contributo; pubblicazion*; rivista; costi di pubblicazione,Documenti e richieste · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:209,513,3324",,,,,,,,,,,,,,,,,Il link apre l’elenco dei moduli: scarica `Richiesta contributo FORD per Open Access`.,"Area riservata DPG (Intranet GeBeS), voce Documenti e richieste",2026-12-02
+eventi-ospiti,"Convegni, seminari e ospiti",Ricerca,evento; convegno; workshop; seminario; conferenza; organizz*; ospite; visiting scientist; visiting; academic guest; lettera di invito; patrocinio; Commissione Scientifica,,ricerca.dpg@unipd.it,,Moduli · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:209,513,3324",,Patrocinio · SSO,https://richieste.dpg.psy.unipd.it/patrocinio/insert,,,,,,,,,,,"**Per i seminari:** area riservata, `Documenti e richieste` > `Richiesta autorizzazione per seminari`.
 
 **Per gli ospiti:** area riservata, `Documenti e richieste` > `Academic guest form`.
 
@@ -50,23 +73,56 @@ Area riservata DPG (Intranet GeBeS), voce Documenti e richieste
 Portale richieste DPG (accesso SSO)",2026-11-25
 terza-missione,"Terza missione, contratti e convenzioni",Ricerca,terza missione; conto terzi; spin-off; spinoff; brevett*; consulenza; divulgazione; public engagement; convenzione; contratto; titolarità congiunta; azienda; SUA TM,,terzamissione.dpg@unipd.it,,Schemi di contratto · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,36038",,,,,,,,,,,,,,"Spin-off, brevetti, conto terzi, convenzioni e divulgazione. Gli schemi di contratto di ricerca e di convenzione, anche in inglese, sono nell’area riservata.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=23
 Area riservata DPG (Intranet GeBeS), voce Contratti",2026-11-26
-qualtrics,Questionari Qualtrics,Esperimenti e strumenti,Qualtrics; account; questionario; survey; sondaggio; report,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,Account sulla licenza del Dipartimento e assistenza dalla progettazione al report.,https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=55,2026-11-25
-programmazione-esperimenti,Programmare esperimenti,Esperimenti e strumenti,E-Prime; Eprime; OpenSesame; JATOS; esperimento online; script; Python; C++; Java; programm*; paradigma,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,Sviluppo o revisione di esperimenti e server per gli esperimenti online.,"https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=53
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=57",2026-11-25
-strumentazione,"EEG, eye tracker e altra strumentazione",Esperimenti e strumenti,EEG; potenziali evocati; psicofisiolog*; parametri fisiologici; eye tracker; eyetracker; movimenti oculari; Tobii; Pupil Labs; realtà virtuale; VR; CAVE; simulatore di guida; Lander; analisi del movimento; SMART; SIMI; CyberGlove; piante; attrezzatur*; prenot*; fuori sede,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,Calendario/prenota attrezzature · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3367",,Uso fuori sede · SSO,https://richieste.dpg.psy.unipd.it/autorizzazione_strumentazione/search,,,,,,,,,,,"Consulenza, integrazione con gli esperimenti e manutenzione. Per usare la strumentazione in o fuori sede, cerca lo strumento nel modulo di autorizzazione del portale richieste DPG.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=33
+qualtrics,Questionari Qualtrics,Esperimenti e strumenti,Qualtrics; account; questionario; survey; sondaggio; report,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"**Per un account:** ticket di tipo `Qualtrics`, chiedendo la creazione sulla piattaforma del Dipartimento.
+
+**Per un questionario:** con lo stesso tipo di ticket puoi chiedere aiuto per fattibilità delle domande, costruzione (anche con script HTML/JavaScript), diffusione e report finale.",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=55,2026-12-02
+programmazione-esperimenti,Programmare esperimenti,Esperimenti e strumenti,E-Prime; Eprime; OpenSesame; JATOS; esperimento online; script; Python; C++; Java; programm*; paradigma,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"Ticket di tipo `Programmazione Software`.
+
+**Con E-Prime o OpenSesame:** sviluppo completo o parziale e integrazione di script esistenti.
+
+**Per esperimenti online:** gestione del server del Dipartimento (JATOS).
+
+**Con strumenti non ordinari** (C++, Python, Java, SDK, hardware particolare): studio di fattibilità e realizzazione.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=53
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=57",2026-12-02
+strumentazione,"EEG, eye tracker e altra strumentazione",Esperimenti e strumenti,EEG; potenziali evocati; psicofisiolog*; parametri fisiologici; eye tracker; eyetracker; movimenti oculari; Tobii; Pupil Labs; realtà virtuale; VR; CAVE; simulatore di guida; Lander; analisi del movimento; SMART; SIMI; CyberGlove; piante; attrezzatur*; prenot*; fuori sede,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,Calendario/prenota attrezzature · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3367",,Uso fuori sede · SSO,https://richieste.dpg.psy.unipd.it/autorizzazione_strumentazione/search,,Attrezzature mobili,https://www.dpg.unipd.it/ricerca/laboratori/attrezzature-mobili,istruzioni,,,,,,,"**Per usare uno strumento mobile:** verifica sul calendario che sia libero e prenotalo. La pagina delle attrezzature indica quali sono e i manuali.
+
+**Per l’autorizzazione all’uso in o fuori sede:** cerca lo strumento nel modulo del portale richieste DPG.
+
+**Per consulenza, guasti o integrazione con un esperimento** (EEG e psicofisiologia, eye tracker, realtà virtuale): ticket HelpMe.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=33
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=40
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=58
+https://www.dpg.unipd.it/ricerca/laboratori/attrezzature-mobili
 Area riservata DPG (Intranet GeBeS), voce Prenotazioni › Attrezzature
-Portale richieste DPG (accesso SSO), scheda Servizi Tecnici",2026-11-25
-apparati-sperimentali,"Stampa 3D, elettronica e lavorazioni",Esperimenti e strumenti,stampa 3D; stampante 3D; elettronica; interfaccia; trigger; circuito; misurazione segnali; riparazione; lavorazioni meccaniche; plexiglass; costru*; realizz*; collaborazione tecnici,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,Collaborazione tecnici · SSO,https://richieste.dpg.psy.unipd.it/collaborazione-scientifica/insert,,,,,,,,,,,,,,Progettazione e realizzazione di apparati. Per una collaborazione scientifica con i tecnici usa il modulo dedicato del portale richieste DPG.,"https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=34
+Portale richieste DPG (accesso SSO), scheda Servizi Tecnici",2026-12-02
+apparati-sperimentali,"Stampa 3D, elettronica e lavorazioni",Esperimenti e strumenti,stampa 3D; stampante 3D; elettronica; interfaccia; trigger; circuito; misurazione segnali; riparazione; lavorazioni meccaniche; plexiglass; costru*; realizz*; collaborazione tecnici,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,Collaborazione tecnici · SSO,https://richieste.dpg.psy.unipd.it/collaborazione-scientifica/insert,,,,,,,,,,,,,,"**Per la stampa 3D:** ticket `Stampante 3D`, per modellare, stampare, replicare o modificare pezzi.
+
+**Per l’elettronica:** ticket `Elettronica, Interfacce`, per segnali fra apparecchiature (per esempio EEG e PC), misure e piccole riparazioni.
+
+**Per le lavorazioni meccaniche:** contenitori, stimoli, sostegni e riparazioni, con stima di fattibilità e tempi.
+
+**Per una collaborazione scientifica con i tecnici:** modulo dedicato del portale richieste DPG.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=34
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=35
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=39
-Portale richieste DPG (accesso SSO), scheda Servizi Tecnici",2026-11-25
-video-stimoli,"Video, foto e stimoli",Esperimenti e strumenti,video; riprese; montaggio; videolezione; aula polivalente; foto; fotoritocco; stimolo; audiovisivo; animazione; motion graphics; drone; prestito attrezzatura,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"Stimoli audiovisivi, filmati, videolezioni e prestito di attrezzatura.",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=37,2026-11-25
-calcolo-server,"Server, macchine virtuali e calcolo",Esperimenti e strumenti,server; macchina virtuale; VM; virtual machine; backup; cluster; calcolo; big data; analisi dati,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,,"https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=56
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=62",2026-11-25
-vlab,Virtual Lab (VLab),Esperimenti e strumenti,VLab; Virtual Lab; laboratorio virtuale; software; da casa; remoto,VLab DPG,https://www.dpg.unipd.it/vlab-ricerca,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,"Software di Ateneo già installato, accessibile anche da casa.","https://www.dpg.unipd.it/vlab-ricerca
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=60",2026-11-25
+Portale richieste DPG (accesso SSO), scheda Servizi Tecnici",2026-12-02
+video-stimoli,"Video, foto e stimoli",Esperimenti e strumenti,video; riprese; montaggio; videolezione; aula polivalente; foto; fotoritocco; stimolo; audiovisivo; animazione; motion graphics; drone; prestito attrezzatura,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"**Per stimoli e filmati:** ticket `Video, video editing` (riprese, montaggio, fotoritocco, animazioni e immagini o video generati con IA).
+
+**Per fare da te:** ticket `Prestiti / Consegna` per videocamera, luci, stabilizzatore e altro; su prenotazione c’è anche una postazione Mac di montaggio.
+
+**Per una videolezione:** l’aula polivalente è predisposta all’uso autonomo; si può chiedere assistenza.",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=37,2026-12-02
+calcolo-server,"Server, macchine virtuali e calcolo",Esperimenti e strumenti,server; macchina virtuale; VM; virtual machine; backup; cluster; calcolo; big data; analisi dati,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"Ticket di tipo `Server Dpg`.
+
+**Per una macchina virtuale o un server:** indica lo scopo (calcolo, analisi, gestione di esperimenti). Viene creata nel cluster del Dipartimento, con backup programmato.
+
+**Per analisi pesanti o grandi quantità di dati:** chiedi una consulenza per scegliere fra server virtuali e macchine di calcolo in laboratorio.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=56
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=62",2026-12-02
+vlab,Virtual Lab (VLab),Esperimenti e strumenti,VLab; Virtual Lab; laboratorio virtuale; software; da casa; remoto; prenot*; slot; VMware; Horizon; E-Prime; OpenSesame; PsychoPy; MATLAB; SPSS; RStudio; Jasp; AtlasTi,Prenota VLab · SSO,https://vlabbooking.vdi.ict.unipd.it/,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,Istruzioni e video,https://www.dpg.unipd.it/vlab-ricerca,istruzioni,,,,,,,,,,"Computer virtuale con i software già installati (per esempio E-Prime, OpenSesame, PsychoPy, MATLAB, R, SPSS, AtlasTi), usabile anche da casa.
+
+**La prima volta:** ticket di tipo `VLab (Virtual Lab)` per l’attivazione; installa il client VMware Horizon (server vlab.vdi.ict.unipd.it).
+
+**Ogni volta:** prenota uno slot e collegati in quell’orario; a fine slot la sessione si chiude.
+
+**Attenzione ai file:** restano solo quelli nelle cartelle del profilo (Desktop, Documenti…). Quelli nella cartella Temporary_Working_Area si cancellano a ogni nuova sessione.","https://www.dpg.unipd.it/vlab-ricerca
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=60",2026-12-02
 richiesta-missione,Autorizzazione missione,Missioni e spese,missione; domanda; autorizz*; trasferta; convegno; congresso; fuori sede; SIT; chied*; richie*,Domanda di missione · SSO,https://apps.unipd.it/richieste3/index/landzone?tipo=Missione,,Istruzioni di Ateneo,https://www.unipd.it/missioni,istruzioni,,,,,,,,,,,,,"Prima della partenza: «Domanda di missione e consuntivo spese» › «Avvia la procedura». Il consuntivo, dopo la missione, si compila sulla stessa richiesta (vedi Rimborso missione).","https://www.unipd.it/missioni
 Richieste di Ateneo (accesso SSO), Nuova richiesta › Domanda di missione e consuntivo spese",2026-11-25
 rimborso-missione,Rimborso missione,Missioni e spese,rimborso; missione; consuntivo; spese; trasferta; giustificativo; ricevuta; scontrino; anticip*; contabilità; liquidazione; richie*; chied*,Le mie richieste · SSO,https://apps.unipd.it/richieste3/index/showlist,,DPG,giovanna.mezzetti@unipd.it,,,,,,,,,,,,,,Dopo la data della missione apri in «Le mie richieste» la domanda autorizzata (stato «Autorizzata – inserimento consuntivo dopo data missione») e compila il consuntivo spese.,"https://www.unipd.it/missioni
@@ -74,13 +130,20 @@ Richieste di Ateneo (accesso SSO), Le mie richieste
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=27",2026-11-25
 fondi-residui,Fondi disponibili,Missioni e spese,fondi; residui; disponibil*; budget; DOR; progett*; speso; saldo; quanto ho; situazione fondi; contabilità,Situazione fondi · SSO,https://apex.cca.unipd.it/pls/apex/f?p=376:4,,,,,,,,,,,,,,,,,"Per ogni progetto e per la DOR: importo, speso e disponibile. Il disponibile comprende anche costi non ancora registrati, come missioni autorizzate e non ancora rimborsate o acquisti in corso.","Indicazione di Enrico, 2026-11-25
 Applicativo «Situazione Fondi Docente» (accesso SSO)",2026-11-25
-iscrizione-convegni,Iscrizione a un convegno,Missioni e spese,iscrizione; quota di iscrizione; registration fee; convegno; congresso; conferenza; anticip*,DPG,giovanna.mezzetti@unipd.it,,,,,,,,,,,,,,,,,"Su appuntamento, da fissare via email.",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=27,2026-11-25
+iscrizione-convegni,Iscrizione a un convegno,Missioni e spese,iscrizione; quota di iscrizione; registration fee; convegno; congresso; conferenza; anticip*,DPG,giovanna.mezzetti@unipd.it,,,,,,,,,,,,,,,,,"**Per l’iscrizione o un anticipo:** fissa un appuntamento via email con il servizio missioni del Dipartimento.
+
+**Per la missione:** l’autorizzazione si chiede a parte, prima di partire (scheda [Autorizzazione missione](https://enricotoffalini.github.io/rubricaDPG/#richiesta-missione)).","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=27
+https://www.unipd.it/missioni",2026-12-02
 acquisti,Acquisti e ordini,Missioni e spese,acquist*; ordin*; comprare; preventiv*; MePA; Consip; fornitura; fornitore; fattura; carta di credito; inventario; materiale; quota associativa; donazione,Richiesta ordine · SSO,https://richieste.dpg.psy.unipd.it/ordine/insert,,,ricerca.dpg@unipd.it,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,"**Per gli ordini:** modulo `Richiesta Ordine` del portale richieste DPG.
 
-**Per computer, attrezzature di laboratorio e preventivi tecnici:** ticket HelpMe.","Portale richieste DPG (accesso SSO), scheda Risorse
+**Per computer, attrezzature di laboratorio e preventivi tecnici:** ticket `Ordine Materiale Informatico e di Laboratorio`.","Portale richieste DPG (accesso SSO), scheda Risorse
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=26
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=50",2026-11-25
-piccole-spese,Rimborso piccole spese,Missioni e spese,piccole spese; contanti; fondo economale; scontrino; rimborso; spesa,DPG,marika.zago@unipd.it,,,,,,,,,,,,,,,,,"Rimborso delle piccole spese pagate in contanti, su appuntamento via email.",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=25,2026-11-25
+piccole-spese,Rimborso piccole spese,Missioni e spese,piccole spese; contanti; fondo economale; scontrino; rimborso; spesa,DPG,marika.zago@unipd.it,,,,,,,,,,,,,,,,,"**Per piccole spese pagate in contanti:** rimborso dal fondo economale, su appuntamento da fissare via email.
+
+**Per spese di missione:** scheda [Rimborso missione](https://enricotoffalini.github.io/rubricaDPG/#rimborso-missione).
+
+**Per un acquisto ancora da fare:** scheda [Acquisti e ordini](https://enricotoffalini.github.io/rubricaDPG/#acquisti).",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=25,2026-12-02
 sale-riunioni,Sale riunioni DPG,Aule e laboratori,sala riunioni; auletta; riunione; lab meeting; prenot*; spost*; annull*; Musatti; Sala Polivalente; GeBeS; MyGeBeS; calendario; disponibil*; chiavi; pannello chiavi,Calendario/prenota sale · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3382",,Sala Musatti (Polo),https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/prenotazione-sala-riunioni-c-musatti,,DPG,jacopo.torre@unipd.it,,,,,,,,,,,"Calendario giornaliero di aulette e sale riunioni; prenota con «Prenota». Le tue prenotazioni sono in **MyGeBeS**, in alto a destra.
 
 Per aprire le sale riunioni con il badge (o prelevare le chiavi dal pannello al piano -1) chiedi l’abilitazione all’indirizzo DPG; va richiesta di nuovo quando cambi badge.","Area riservata DPG (Intranet GeBeS), voce Prenotazioni › Aule e sale riunioni
@@ -109,16 +172,33 @@ accessi-edifici,"Accesso a edifici, garage e box bici",Edifici e accessi,badge; 
 
 Varchi gestiti dal Polo: Psico1, Psico2 (accesso al DPG), Psico3, CLA, piazza e garage interrati della Cittadella dello Studente.","https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/richiesta-abilitazione-accessi-badge
 Indicazione di Enrico, 2026-11-25",2026-11-25
-manutenzione,Guasti in uffici ed edifici,Edifici e accessi,guasto; manutenzione; riscaldamento; condizionatore; luce; elettric*; acqua; perdita; ascensore; porta; serratura; segnal*; Polo di Psicologia,Polo,manutenzione.polopsicologia@unipd.it,,Richiesta manutenzione,https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/richiesta-manutenzione,istruzioni,,,,,,,,,,,,,"Impianti termici, elettrici e idraulici, antincendio e ascensori degli edifici di Psicologia.",https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/richiesta-manutenzione,2026-11-25
-guardia-tecnica,Assistenza informatica,Servizi DPG,guardia tecnica; supporto informatico; chied*; help desk; helpdesk; HelpMe; ticket; computer; PC; riparazione; install*; software; posta elettronica; videoconferenz*; Zoom; rete; wifi; VPN; lauree online; esami online,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,guardiatecnica.dpg@unipd.it,,Le mie richieste · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:140:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3385",,,,,,,,,,,,"https://www.dpg.unipd.it/servizi/guardia-tecnica
-Area riservata DPG (Intranet GeBeS), voce Help*Me-Guardia*Tecnica",2026-11-25
+manutenzione,Guasti in uffici ed edifici,Edifici e accessi,guasto; manutenzione; riscaldamento; condizionatore; luce; elettric*; acqua; perdita; ascensore; porta; serratura; segnal*; Polo di Psicologia,Polo,manutenzione.polopsicologia@unipd.it,,Richiesta manutenzione,https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/richiesta-manutenzione,istruzioni,Emergenze,https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/emergenze,istruzioni,,,,,,,,,,"**Per un guasto non urgente** (riscaldamento, luce, acqua, antincendio, ascensori): scrivi al Polo.
+
+**Per un guasto urgente a Polo aperto:** 049 827 6485 o 049 827 6511.
+
+**Per un’emergenza tecnica a Polo chiuso:** 049 827 3897 (Servizi tecnici) o 049 827 3898 (Patrimonio).","https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/richiesta-manutenzione
+https://polo.psicologia.unipd.it/servizi-polo-multifunzionale-psicologia/emergenze",2026-12-02
+guardia-tecnica,Assistenza informatica,Servizi DPG,guardia tecnica; supporto informatico; chied*; help desk; helpdesk; HelpMe; ticket; computer; PC; riparazione; install*; software; posta elettronica; videoconferenz*; Zoom; rete; wifi; VPN; lauree online; esami online,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,guardiatecnica.dpg@unipd.it,,Le mie richieste · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:140:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3385",,,,,,,,,,,"**Attenzione:** il testo del ticket è consultabile da tutti gli utenti GeBeS. Non scriverci dati personali o riservati.
+
+**Per aprire un ticket:** scegli il `Tipo di richiesta`, per esempio `Software (installazione e attivazioni)`, `Posta Elettronica`, `Rete Dati (navigazione Internet, WIFI)` o `Videoconferenze (Skype, Zoom)`. Allegati fino a 5 MB.
+
+**Per urgenze:** 049 827 6940, dal lunedì al venerdì 9.30–13.30 e 15–17. Gli interventi oltre un’ora vengono programmati.
+
+**Per seguire una richiesta già aperta:** `Le Mie Richieste`.","https://www.dpg.unipd.it/servizi/guardia-tecnica
+Area riservata DPG (Intranet GeBeS), Help*Me-Guardia*Tecnica, modulo Nuova Richiesta e Le Mie Richieste (accesso SSO)",2026-12-02
 area-riservata,Area riservata DPG (Intranet),Servizi DPG,intranet; area riservata; GeBeS; MyGeBeS; modulistica; moduli; documenti interni; calendari,Area riservata · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:100:::NO:100:F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513",,,,,,,,,,,,,,,,,"Calendari di prenotazione (laboratori, sale riunioni, attrezzature, auto), modulistica, verbali degli organi e HelpMe.","Area riservata DPG (Intranet GeBeS)
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=64",2026-11-25
-verbali-organi,Verbali di Consiglio e Giunta,Servizi DPG,verbal*; consiglio di dipartimento; giunta; commissione AQ; BIFED; corsi di studio; delibera; ordine del giorno; calendario attività,Verbali Consiglio · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,38329",,Verbali Giunta · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,33559",,Area riservata · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:100:::NO:100:F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513",,,,,,,,,,,"**Per l’anno in corso:** i primi due link aprono i verbali di Consiglio e Giunta.
+verbali-organi,Verbali di Consiglio e Giunta,Servizi DPG,verbal*; consiglio di dipartimento; giunta; commissione AQ; BIFED; corsi di studio; delibera; ordine del giorno; calendario attività,Verbali Consiglio · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,38329",,Verbali Giunta · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:211,513,33559",,Documenti e richieste · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:209,513,3324",,,,,,,,,,,"**Per l’anno in corso:** i primi due link aprono i verbali di Consiglio e Giunta.
 
 **Per gli anni precedenti e gli altri organi** (commissioni AQ e BIFED, consigli dei corsi di studio): menu dell’area riservata, sotto `Documenti e richieste`, dove c’è anche il `Calendario attività DPG`.",Area riservata DPG (Intranet GeBeS),2026-11-26
-modelli-documenti,"Carta intestata, loghi e modello slide",Servizi DPG,carta intestata; letterhead; logo; loghi; modello PowerPoint; template; slide; presentazione; descrizione dipartimento; inglese,Area riservata · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:100:::NO:100:F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513",,,,,,,,,,,,,,,,,"Nel menu «Documenti e richieste»: carta intestata in italiano e inglese, modello PowerPoint, loghi e descrizione del Dipartimento in inglese.","Area riservata DPG (Intranet GeBeS), voce Documenti e richieste",2026-11-25
-segreteria-direzione,Segreteria di Direzione,Servizi DPG,chiave; studio; ufficio; incarico esterno; autorizzazione incarico; nulla osta; insegnamento fuori sede; account esterno; ext; ospite; protocollo; posta; consiglio di dipartimento; elezioni,,direzione.dpg@unipd.it,,Incarichi esterni · SSO,https://apps.unipd.it/richieste3/index/landzone?tipo=IncarichiEsterniDocenti,,,,,,,,,,,,,,"Chiavi di studi e uffici, incarichi esterni, account @ext per ospiti e organi del Dipartimento.
+modelli-documenti,"Carta intestata, loghi e modello slide",Servizi DPG,carta intestata; letterhead; logo; loghi; modello PowerPoint; template; slide; presentazione; descrizione dipartimento; inglese,Documenti e richieste · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:209,513,3324",,,,,,,,,,,,,,,,,"Il link apre l’elenco dei documenti.
+
+**Per lettere e slide:** `Carta intestata italiano`, `Carta intestata inglese`, `Modello PowerPoint`.
+
+**Per i loghi:** voce `Loghi`.
+
+**Per presentare il Dipartimento:** `DESCRIZIONE DIPARTIMENTO IN INGLESE`.","Area riservata DPG (Intranet GeBeS), voce Documenti e richieste",2026-12-02
+segreteria-direzione,Segreteria di Direzione,Servizi DPG,chiave; studio; ufficio; incarico esterno; autorizzazione incarico; nulla osta; insegnamento fuori sede; account esterno; ext; ospite; protocollo; posta; consiglio di dipartimento; elezioni,,direzione.dpg@unipd.it,,Incarichi esterni · SSO,https://apps.unipd.it/richieste3/index/landzone?tipo=IncarichiEsterniDocenti,,Documenti e richieste · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:999:::::P999_PAGE,P999_FSVM_COD_ID,P999_FSVM_COD_ID_SEQUENCE:209,513,3324",,,,,,,,,,,"Chiavi di studi e uffici, incarichi esterni, account @ext per ospiti e organi del Dipartimento.
 
 **Per un incarico esterno:** la richiesta di autorizzazione si presenta nel portale Richieste di Ateneo.
 
@@ -126,14 +206,28 @@ segreteria-direzione,Segreteria di Direzione,Servizi DPG,chiave; studio; ufficio
 https://dpg.unipd.it/ricerca/laboratori/richiesta-di-accesso-ai-laboratori
 Area riservata DPG (Intranet GeBeS)
 Richieste di Ateneo (accesso SSO), Nuova richiesta › Incarichi esterni docenti",2026-11-25
-veicolo,Auto del Dipartimento,Servizi DPG,auto; macchina; veicolo; automobile; furgone; mezzi di servizio; prenot*; noleggio; trasferta; autorizz*,Calendario/prenota auto · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3408",,Autorizzazione · SSO,https://richieste.dpg.psy.unipd.it/veicolo-dipartimentale/insert,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,Prenota sul calendario «Mezzi di servizio»; l’autorizzazione all’uso si chiede con il modulo «Veicolo Dipartimentale» del portale richieste DPG.,"Area riservata DPG (Intranet GeBeS), voce Prenotazioni › Mezzi di servizio
+veicolo,Auto del Dipartimento,Servizi DPG,auto; macchina; veicolo; automobile; furgone; mezzi di servizio; prenot*; noleggio; trasferta; autorizz*,Calendario/prenota auto · SSO,"https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3408",,Autorizzazione · SSO,https://richieste.dpg.psy.unipd.it/veicolo-dipartimentale/insert,,Regolamento,https://www.dpg.unipd.it/sites/dpg.unipd.it/files/RegolamentoUsoVeicoloDPG.pdf,istruzioni,DPG,automezzi.dpg@unipd.it,,,,,,,,"**Prima, una tantum:** chiedi l’autorizzazione nel portale richieste DPG (dura al massimo 6 mesi, rinnovabili). A chi è in dottorato, assegno o borsa serve la firma di chi è responsabile scientifico.
+
+**Poi, per ogni uso:** prenota sul calendario `Mezzi di servizio`. Con la prenotazione confermata ritiri le chiavi dalla bacheca dei laboratori, piano interrato di Psico1. Chi prenota deve guidare.
+
+**Al rientro:** riporta l’auto al suo posto nel garage di Psico1, collegala alla ricarica e compila il foglio di viaggio.
+
+**Costi e limiti:** 0,25 €/km per chi afferisce al DPG. L’auto elettrica entra in ZTL ma non può usare le corsie di bus e taxi.
+
+**Per anomalie o danni:** scrivi all’indirizzo indicato.","Area riservata DPG (Intranet GeBeS), voce Prenotazioni › Mezzi di servizio
 Portale richieste DPG (accesso SSO), scheda Risorse
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=52",2026-11-25
-stampanti,Stampanti e fotocopiatrici,Servizi DPG,stamp*; stampante; fotocopiatrice; fotocopia; scanner; multifunzione; PaperCut; credito; print; tessera; badge,Stampa via web e credito,https://print.dpg.psy.unipd.it/,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,"PaperCut: stampa da web e verifica del credito. Per account, tessere associate ed errori di stampa (Psico1, Psico2, HIT) apri un ticket.","Indicazione di Enrico, 2026-11-25
+https://www.dpg.unipd.it/servizi/veicolo-dipartimento
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/RegolamentoUsoVeicoloDPG.pdf
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=52",2026-12-02
+stampanti,Stampanti e fotocopiatrici,Servizi DPG,stamp*; stampante; fotocopiatrice; fotocopia; scanner; multifunzione; PaperCut; credito; print; tessera; badge,Stampa via web e credito,https://print.dpg.psy.unipd.it/,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,"**Per stampare da web o vedere il credito:** PaperCut.
+
+**Per account, tessere associate ed errori di stampa** (Psico1, Psico2, HIT): ticket `Stampanti Multifunzione di rete e locali`.","Indicazione di Enrico, 2026-11-25
 Area riservata DPG (Intranet GeBeS), voce Verifica Credito e Stampa da WEB
 https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=71",2026-11-25
-telefono,Telefono d’ufficio e cellulare,Servizi DPG,telefono; telefonia; linea telefonica; interno; cellulare; SIM; guasto; spostare,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"Attivazione, spostamento, modifica e guasti di linee fisse e mobili.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=46
-https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=47",2026-11-25
+telefono,Telefono d’ufficio e cellulare,Servizi DPG,telefono; telefonia; linea telefonica; interno; cellulare; SIM; guasto; spostare,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,,,,"**Per il telefono fisso:** ticket `Telefonia Fissa` (apertura, chiusura, spostamento o modifica della linea, guasti).
+
+**Per il cellulare di servizio:** ticket `Telefonia Mobile` (apertura, chiusura o modifica della numerazione).","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=46
+https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=47",2026-12-02
 licenze-software,Licenze software e PC da amministratore,Servizi DPG,licenz*; software; acquisto software; programma; installare; amministratore; admin; power user; diritti; software di Ateneo; licenza personale; ASIT; SPSS; MATLAB; Mathematica; Overleaf; Office 365; Microsoft; Adobe; SAS; JMP; Origin; ChatGPT,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,PC da amministratore · SSO,https://richieste.dpg.psy.unipd.it/poweruser/insert,,Software di Ateneo,https://asit.unipd.it/servizi/strumenti/contratti-software-licenze,istruzioni,,,,,,,,,,"**Per i software con contratto di Ateneo** (per esempio SPSS, MATLAB, Mathematica, Overleaf, Office 365, Adobe): parti dal catalogo ASIT `Contratti Software e Licenze`. Ogni scheda dice chi può usarli, l’eventuale contributo e come ottenere la licenza (alcune schede chiedono il login).
 
 **Per gestire il tuo PC con diritti di amministratore:** modulo `Power-User` del portale richieste DPG.
@@ -141,7 +235,11 @@ licenze-software,Licenze software e PC da amministratore,Servizi DPG,licenz*; so
 **Per altre licenze e installazioni:** ticket HelpMe.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=61
 Portale richieste DPG (accesso SSO), scheda Servizi Tecnici
 https://asit.unipd.it/servizi/strumenti/contratti-software-licenze",2026-11-25
-comunicazione,Comunicare un evento o una notizia,Servizi DPG,comunicazione; news; notizia; evento; social; Instagram; Facebook; LinkedIn; YouTube; pubblicizz*; promuov*; locandina; comunicato stampa; divulgazione,,comunicazione.dpg@unipd.it,,,,,,,,,,,,,,,,,Scrivi con anticipo rispetto alla data dell’iniziativa.,https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=69,2026-11-25
+comunicazione,Comunicare un evento o una notizia,Servizi DPG,comunicazione; news; notizia; evento; social; Instagram; Facebook; LinkedIn; YouTube; pubblicizz*; promuov*; locandina; comunicato stampa; divulgazione,,comunicazione.dpg@unipd.it,,Ticket HelpMe,https://unipd.link/dpg_guardia_tecnica,,,,,,,,,,,,,,"**Per una notizia o un evento:** mail o ticket `Comunicazione-Social`, per sito e social del Dipartimento (Facebook, Instagram, LinkedIn, YouTube). Scrivi con anticipo.
+
+**Per un comunicato stampa o i canali di Ateneo:** il servizio si coordina con l’Ufficio Stampa e la comunicazione di Ateneo.
+
+**Per materiali divulgativi:** grafica e testi di locandine, poster, caroselli, infografiche e video brevi.",https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=69,2026-12-02
 sito-web,Sito web DPG,Servizi DPG,sito; pagina web; webmaster; pagina personale; aggiorn*; modific*; correggere; pubblicare; hosting; mini sito,,webmaster.dpg@unipd.it,,Hosting o mini sito · SSO,https://richieste.dpg.psy.unipd.it/hosting-web/insert,,,,,,,,,,,,,,"**Per modifiche alle pagine:** scrivi al webmaster.
 
 **Per un mini sito o un hosting web DPG:** modulo `Hosting Web` del portale richieste DPG.","https://www.dpg.unipd.it/sites/dpg.unipd.it/files/Carta_serviziDPG200526.pdf#page=67

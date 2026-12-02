@@ -305,6 +305,7 @@ local DESTINAZIONI_DIRETTE = {
   ["https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3359"] = true,
   ["https://apex.cca.unipd.it/pls/apex/f?p=1300:104:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:513,3408"] = true,
   ["https://print.dpg.psy.unipd.it/"] = true,
+  ["https://vlabbooking.vdi.ict.unipd.it/"] = true,
   ["https://unipd.u-web.cineca.it/appced/lista-documenti"] = true,
   ["https://unipd.webfirma.cineca.it/my-web-firma/index#/processes/"] = true,
   ["https://mysign.infocert.it/"] = true,
