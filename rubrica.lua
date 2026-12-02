@@ -153,12 +153,14 @@ local LABELS = {
   ["sedute-laurea"] = {{"**Comunicaz. disponibilità**", "`Comunicaz. disponibilità`"}, {"**Inserimento valutazioni**", "`Inserimento valutazioni`"}}
 }
 
--- Nell'anteprima restano le etichette; il resto della formattazione si vede nella scheda estesa.
+-- Nell'anteprima restano le etichette, il grassetto e i paragrafi; il resto della formattazione si vede nella scheda estesa.
 local function preview_inlines(inlines)
   local html = {}
   for _, inline in ipairs(inlines) do
     if inline.t == "Code" then
       html[#html + 1] = "<code>" .. escape(inline.text) .. "</code>"
+    elseif inline.t == "Strong" then
+      html[#html + 1] = "<strong>" .. preview_inlines(inline.content) .. "</strong>"
     elseif pandoc.utils.type(inline.content) == "Inlines" then
       html[#html + 1] = preview_inlines(inline.content)
     else
@@ -207,7 +209,7 @@ local function note(text, id)
   for _, block in ipairs(preview_doc.blocks) do
     preview[#preview + 1] = preview_inlines(pandoc.utils.blocks_to_inlines({block}))
   end
-  return pandoc.write(doc, "html"), table.concat(preview, " "), rich
+  return pandoc.write(doc, "html"), table.concat(preview, "<br>"), rich
 end
 
 local data
@@ -271,6 +273,7 @@ local DESTINAZIONI_DIRETTE = {
   ["https://apex.cca.unipd.it/pls/apex/f?p=1300:129:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:1083,16418"] = true,
   ["https://apex.cca.unipd.it/pls/apex/f?p=1300:129:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:1083,17121"] = true,
   ["https://uniweb.unipd.it/auth/docente/Graduation/LaureandiAssegnati.do"] = true,
+  ["https://uniweb.unipd.it/auth/docente/Graduation/ElencoSeduteLaurea.do?menu_opened_cod=menu_link-navbox_docenti_Commissioni"] = true,
   ["https://apex.cca.unipd.it/pls/apex/f?p=1300:170:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:1083,17130"] = true,
   ["https://apex.cca.unipd.it/pls/apex/f?p=1300:170:::::F1300_FSVM_COD_ID,F1300_FSVM_COD_ID_SEQUENCE:1083,17133"] = true,
   ["https://unipd.u-web.cineca.it/appts/registro/"] = true,

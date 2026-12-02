@@ -552,6 +552,16 @@ body {
   overflow: hidden;
 }
 
+/* note divise per casi («Per le triennali: …»): più righe, per far vedere anche il secondo caso */
+.voce > .promemoria:has(strong) {
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+}
+
+.promemoria strong {
+  color: var(--inchiostro);
+}
+
 /* :not(.sourceCode) serve a battere `p code:not(.sourceCode)` di Quarto,
    che altrimenti impone uno sfondo chiaro anche nel tema scuro */
 .promemoria code:not(.sourceCode),

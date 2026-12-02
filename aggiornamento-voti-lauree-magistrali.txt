@@ -1,0 +1,24 @@
+Aggiornare la voce «Valutazioni delle prove finali» della Rubrica DPG
+
+Usa il connettore Google Sheets per aggiornare il foglio `voci`.
+https://docs.google.com/spreadsheets/d/18lKhyLEYYB2PoiSrWFU4NJZklvNQ81ohMt3GSircG1M/edit#gid=0
+
+Cerca l’ID `valutazioni-laurea` in colonna A. Al 2 dicembre 2026 era alla riga 50. Mantieni l’ID, il titolo, la categoria e il pulsante GeBeS per le triennali.
+
+H50 (azione2_etichetta) = Voti magistrali · SSO
+I50 (azione2_url) = https://uniweb.unipd.it/auth/docente/Graduation/ElencoSeduteLaurea.do?menu_opened_cod=menu_link-navbox_docenti_Commissioni
+J50 (azione2_tipo) = lascia vuoto
+
+W50 (nota) = In GeBeS, voce `Inserimento valutazioni`, si registrano le valutazioni delle commissioni preparatorie triennali. Per le lauree magistrali, solo chi presiede la commissione registra il voto finale in Uniweb. Vai a `Commissioni` > `Conseguimento titolo`, apri la seduta e inserisci il `Voto` in `Verbalizzazione`.
+
+D50 (parole_chiave) = aggiungi `verbalizz*; tesi` alle parole chiave esistenti, se assenti.
+
+X50 (fonti) = mantieni le fonti esistenti e aggiungi queste due righe.
+Indicazione di Enrico, 2026-12-02 (link Uniweb e accesso alla verbalizzazione per chi presiede la commissione di laurea magistrale).
+Guida UniPD al conseguimento titolo, pp. 1–3 (menu e inserimento del voto): https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/linee%20guida%20conseguimento_agraria_veterinaria_con_revoca-1.pdf
+
+Y50 (verificata_il) = '2026-12-02 come testo, salvo verifica successiva. Il link è stato provato senza sessione e reindirizza al login SSO UniPD. La schermata della seduta dopo il login resta da verificare.
+
+Il link è già presente tra le destinazioni dirette in `rubrica.lua`. Controllalo prima di intervenire sul file. Dopo l’aggiornamento sul foglio, rileggi la riga, esegui `render.bat nopause` dalla radice della repo e controlla che non compaia «ATTENZIONE». Verifica il diff in `dati/` e `docs/`, la ricerca «inserire voti laurea magistrale» e il pulsante nella voce `#valutazioni-laurea`. `dati/` e `docs/` vengono aggiornati dal render.
+
+Questo promemoria è per il passaggio di consegne. Tienilo fuori dal sito e dai commit.
