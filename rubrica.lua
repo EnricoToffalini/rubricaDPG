@@ -316,6 +316,7 @@ local DESTINAZIONI_DIRETTE = {
   ["https://opinionistudenti.didattica.unipd.it/it/login"] = true,
   ["https://apex.cca.unipd.it/pls/apex/f?p=155"] = true,
   ["https://opinionistudenti.didattica.unipd.it/it/public/opinione"] = true,
+  ["https://psico.elearning.unipd.it/blocks/course_fisher/addcourse.php"] = true,
   ["https://apps.unipd.it/richieste3/index/landzone?tipo=Certificazione350ore_Reg2023"] = true,
   ["https://www.research.unipd.it/securityLanding.htm"] = true,
   ["https://apex.cca.unipd.it/pls/apex/r/upcs/rubrica_qs"] = true

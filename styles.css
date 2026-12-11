@@ -152,10 +152,19 @@ body {
   opacity: .78;
 }
 
-.link-home:any-link {
+.link-home:any-link,
+.link-autore:any-link {
   color: inherit;
   font-weight: inherit;
   text-decoration: none;
+}
+
+.link-autore {
+  transition: text-shadow .18s ease;
+}
+
+.link-autore:is(:hover, :focus-visible) {
+  text-shadow: 0 0 .45em color-mix(in srgb, currentColor 50%, transparent);
 }
 
 /* monogramma personale al posto di loghi istituzionali */
